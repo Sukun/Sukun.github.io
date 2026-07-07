@@ -6,12 +6,41 @@ author_profile: true
 lang: zh
 ---
 
-> **中文版正在建设中 · Chinese version coming soon**
+我是**极地海洋–海冰科学家**，拥有十余年国际研究经历，致力于构建可复现的数据处理流程，将卫星观测与现场数据融合至数值模型。我的研究工作横跨集合数据同化、海–浪–冰过程理解，以及北极边缘冰区的业务化预报应用。
 
-您好！我是**程苏堃博士**，极地海洋–海冰科学家，目前任职于英国雷丁大学国家地球观测中心（NCEO）。我的研究方向包括海冰建模、海浪–海冰相互作用、边缘冰区过程，以及北极海冰的集合资料同化。
+## 现任职务
 
-本页面的完整中文内容正在整理中。在此期间，欢迎访问 [English version](/) 查看完整信息，或通过 **chengsukun@gmail.com** 与我联系。
+**战略研究科学家**，英国国家地球观测中心（NCEO），雷丁大学，英国
+*2024年8月至今*
+
+**副教授**，大连海事大学，中国
+*2023年4月至2024年7月*
+
+## 研究方向
+
+我的研究围绕三个相互交叉的领域展开：
+
+- **海冰动力学与海浪–海冰相互作用**：研究海浪在边缘冰区的传播与衰减机制，开展拉格朗日浮冰尺度建模，以及海冰漂移的概率化预报。
+- **集合数据同化**：实现集合卡尔曼滤波（EnKF），融合实时卫星观测（CryoSat、Sentinel、MODIS），提升海冰再分析与短期预报能力。
+- **再分析评估与海–冰过程理解**：在多太字节级数据集上验证全球海洋再分析产品（ECMWF、英国气象局、Mercator），重点关注大西洋经向翻转环流（AMOC）及亚极地海–冰耦合过程。
+
+## 主要贡献
+
+- **业务化系统**：为北极海冰预报开发的neXtSIM集合数据同化系统，已应用于欧盟哥白尼海洋服务（Copernicus Marine Service）。
+- **同行评审研究成果**：已发表17篇期刊论文，主要发表于*The Cryosphere*、*Journal of Geophysical Research: Oceans*等Q1期刊；另有4篇会议论文、8+次学术报告。
+- **技术领导力**：主导跨机构评估工作，合作方包括ECMWF、英国气象局、Mercator Ocean等欧洲机构；指导博士后及青年科研人员。
+- **培训与知识传播**：为NERC/NCEO DARC数据同化高级培训课程（2025年6月）的30–40名学员开发开源Jupyter Notebook教程，讲授集合卡尔曼滤波实践。
+
+## 教育背景
+
+我拥有**土木工程博士学位**（克拉克森大学，美国，2018年，方向为极地海洋波浪与海冰动力学）以及**航空航天工程硕士学位**（复旦大学，中国，2013年）。我的中文为母语，英文流利。
+
+我曾在英国、挪威、美国、中国四地工作，目前**对全球范围内的远程及现场工作机会持开放态度**。
 
 ---
 
-*This is a placeholder for the Chinese version of the site. Full content will be added later. See the [English site](/) for now.*
+欢迎通过 [Google Scholar](https://scholar.google.com/citations?user=v0MCVPoAAAAJ&hl=zh-CN)、[GitHub](https://github.com/Sukun) 或 [LinkedIn](https://www.linkedin.com/in/cheng-sukun/) 了解我的研究成果，也可直接联系我：**chengsukun@gmail.com**。
+
+---
+
+*English version: [About](/)*

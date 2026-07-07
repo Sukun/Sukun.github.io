@@ -16,13 +16,13 @@ Education
 * **Ph.D. in Civil Engineering** (focus: polar ocean wave & sea ice dynamics), Clarkson University, USA, 2018
   * Advisor: Prof. Hayley H. Shen
   * Full research assistantship throughout
-* **M.E. in Aeronautics & Astronautics Engineering** (aircraft design), Fudan University, China, 2013
+* **M.E. in Aeronautics & Astronautics Engineering** (Aircraft Design; Computational Fluid Dynamics), Fudan University, China, 2013
   * Advisor: Prof. Aiming Yang
-* **B.S. in Mathematics & Applied Mathematics**, China University of Petroleum, China, 2009
+* **B.S. in Mathematics & Applied Mathematics**, China University of Petroleum (East China), China, 2009
 
 Professional Experience
 ======
-* **Research Scientist (Data Assimilation & Reanalysis)**, *2024 – Present*
+* **Strategic Research Scientist**, *2024 – Present*
   * National Centre for Earth Observation (NCEO), University of Reading, UK
   * Lead evaluation of global ocean reanalysis products (GLOREN) with ECMWF, UK Met Office, Mercator Ocean, and CMCC, focusing on AMOC and subpolar ocean–ice interaction
   * Develop AI-enhanced smoothing methods (ORACS) to recover reanalysis skill in data-sparse eras
@@ -35,7 +35,7 @@ Professional Experience
 
 * **Postdoctoral Researcher**, *2019 – 2022*
   * Nansen Environmental and Remote Sensing Center (NERSC), Bergen, Norway
-  * Key contributor to the neXtSIM ensemble data assimilation system (DASIM II project); implemented the Ensemble Kalman Filter for a Lagrangian sea-ice model and integrated real-time satellite drift observations
+  * Primary developer of the neXtSIM ensemble data assimilation system (DASIM II project); implemented the Ensemble Kalman Filter for a Lagrangian sea-ice model and integrated real-time satellite drift observations
   * Flagship result published in *The Cryosphere* (2023)
 
 * **Postdoctoral Researcher**, *2018*

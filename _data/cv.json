@@ -1,14 +1,14 @@
 {
   "basics": {
-    "name": "Your Sidebar Name",
-    "email": "none@example.org",
+    "name": "Dr. Sukun Cheng",
+    "email": "chengsukun@gmail.com",
     "phone": "",
-    "website": "https://academicpages.github.io",
-    "summary": "Currently employed at Red Brick University. Short biography for the left-hand sidebar",
+    "website": "https://Sukun.github.io",
+    "summary": "Currently employed at National Centre for Earth Observation, University of Reading. Polar ocean\u2013ice scientist. Data assimilation, ensemble forecasting, wave\u2013ice interactions.",
     "location": {
       "address": "",
       "postalCode": "",
-      "city": "Earth",
+      "city": "Reading, UK",
       "countryCode": "US",
       "region": ""
     },
@@ -16,137 +16,184 @@
       {
         "network": "Google Scholar",
         "username": "",
-        "url": "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
+        "url": "https://scholar.google.com/citations?user=v0MCVPoAAAAJ&hl=zh-CN"
       },
       {
         "network": "ORCID",
         "username": "",
-        "url": "https://orcid.org/yourorcidurl"
+        "url": "https://orcid.org/0000-0002-7304-2442"
       },
       {
         "network": "GitHub",
-        "username": "academicpages",
-        "url": "https://github.com/academicpages"
+        "username": "Sukun",
+        "url": "https://github.com/Sukun"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "cheng-sukun",
+        "url": "https://www.linkedin.com/in/cheng-sukun"
       }
     ]
   },
   "work": [],
-  "education": [
-    {
-      "institution": "GitHub University",
-      "area": "Ph.D in Version Control Theory",
-      "studyType": "",
-      "startDate": "",
-      "endDate": "2018",
-      "gpa": null,
-      "courses": []
-    },
-    {
-      "institution": "GitHub University",
-      "area": "M.S. in Jekyll",
-      "studyType": "",
-      "startDate": "",
-      "endDate": "2014",
-      "gpa": null,
-      "courses": []
-    },
-    {
-      "institution": "GitHub University",
-      "area": "B.S. in GitHub",
-      "studyType": "",
-      "startDate": "",
-      "endDate": "2012",
-      "gpa": null,
-      "courses": []
-    }
-  ],
+  "education": [],
   "skills": [],
   "languages": [],
   "interests": [],
   "references": [],
   "publications": [
     {
-      "name": "Paper Title Number 1",
-      "publisher": "Journal 1",
-      "releaseDate": "2009-10-01",
-      "website": "https://academicpages.github.io/files/paper1.pdf",
-      "summary": "This paper is about the number 1. The number 2 is left for future work."
+      "name": "Calibrating a viscoelastic sea ice model for wave propagation in the Arctic fall marginal ice zone",
+      "publisher": "Journal of Geophysical Research: Oceans",
+      "releaseDate": "2017-11-01",
+      "website": "https://doi.org/10.1002/2017JC013275",
+      "summary": "Parameter calibration and validation of viscoelastic sea ice models using Arctic field campaign data."
     },
     {
-      "name": "Paper Title Number 2",
-      "publisher": "Journal 1",
-      "releaseDate": "2010-10-01",
-      "website": "https://academicpages.github.io/files/paper2.pdf",
-      "summary": "This paper is about the number 2. The number 3 is left for future work."
+      "name": "Spectral attenuation of ocean waves in pack ice and its application in calibrating viscoelastic wave-in-ice models",
+      "publisher": "The Cryosphere",
+      "releaseDate": "2020-06-01",
+      "website": "https://doi.org/10.5194/tc-14-2053-2020",
+      "summary": "Wave energy attenuation in sea ice using field campaign data and viscoelastic modeling."
     },
     {
-      "name": "Paper Title Number 3",
-      "publisher": "Journal 1",
-      "releaseDate": "2015-10-01",
-      "website": "https://academicpages.github.io/files/paper3.pdf",
-      "summary": "This paper is about the number 3. The number 4 is left for future work."
+      "name": "Arctic sea ice data assimilation combining an ensemble Kalman filter with a novel Lagrangian sea ice model for the winter 2019\u20132020",
+      "publisher": "The Cryosphere",
+      "releaseDate": "2023-06-01",
+      "website": "https://doi.org/10.5194/tc-17-1735-2023",
+      "summary": "Ensemble Kalman Filter implementation for Arctic sea ice forecasting using satellite observations."
     },
     {
-      "name": "Paper Title Number 4",
-      "publisher": "GitHub Journal of Bugs",
-      "releaseDate": "2024-02-17",
-      "website": "https://academicpages.github.io/files/paper3.pdf",
-      "summary": "This paper is about fixing template issue #693."
+      "name": "Wave attenuation by sea ice in the marginal ice zone: Insights from four campaigns near Svalbard",
+      "publisher": "Journal of Physical Oceanography (under review)",
+      "releaseDate": "2025-09-01",
+      "website": "",
+      "summary": "Manuscript under review: Multi-campaign analysis of wave attenuation in the Svalbard marginal ice zone."
     }
   ],
   "presentations": [
     {
-      "name": "Talk 1 on Relevant Topic in Your Field",
-      "event": "UC San Francisco, Department of Testing",
-      "date": "2012-03-01",
-      "location": "San Francisco, CA, USA",
+      "name": "Characterizing the behavior of gravity wave propagation into a floating or submerged viscoelastic layer",
+      "event": "AGU Joint Assembly 2015",
+      "date": "2015-05-01",
+      "location": "Montreal, Canada",
       "description": ""
     },
     {
-      "name": "Tutorial 1 on Relevant Topic in Your Field",
-      "event": "UC-Berkeley Institute for Testing Science",
-      "date": "2013-03-01",
-      "location": "Berkeley, CA, USA",
+      "name": "The mathematical behavior of a viscoelastic sea ice model for ocean wave prediction",
+      "event": "PIMS Workshop",
+      "date": "2015-06-01",
+      "location": "Vancouver, Canada",
       "description": ""
     },
     {
-      "name": "Talk 2 on Relevant Topic in Your Field",
-      "event": "London School of Testing",
-      "date": "2014-02-01",
-      "location": "London, UK",
+      "name": "Preliminary Calibration of a Rheological Sea Ice Model for Wave-In-Ice Using Field Data",
+      "event": "IAHR International Symposium on Ice",
+      "date": "2016-06-01",
+      "location": "Anaheim, USA",
       "description": ""
     },
     {
-      "name": "Conference Proceeding talk 3 on Relevant Topic in Your Field",
-      "event": "Testing Institute of America 2014 Annual Conference",
-      "date": "2014-03-01",
-      "location": "Los Angeles, CA, USA",
+      "name": "A viscoelastic model for wave propagation in the marginal ice zone",
+      "event": "Isaac Newton Institute Workshop",
+      "date": "2017-09-01",
+      "location": "Cambridge, UK",
+      "description": ""
+    },
+    {
+      "name": "Impact of sea ice sources on calibrating a wave-in-ice model",
+      "event": "5th Polar Prediction Workshop",
+      "date": "2018-06-01",
+      "location": "Ann Arbor, Michigan, USA",
+      "description": ""
+    },
+    {
+      "name": "The floe size effect on gravity waves propagating through multiple floes",
+      "event": "SIAM Conference",
+      "date": "2018-07-01",
+      "location": "USA",
+      "description": ""
+    },
+    {
+      "name": "Probabilistic Forecasts of Sea Ice Trajectories in the Arctic",
+      "event": "EGU General Assembly 2021",
+      "date": "2021-04-01",
+      "location": "Online",
+      "description": ""
+    },
+    {
+      "name": "Improved Arctic sea ice forecasting by combining an ensemble Kalman filter with a Lagrangian sea ice model",
+      "event": "EGU General Assembly 2022",
+      "date": "2022-05-01",
+      "location": "Vienna, Austria",
       "description": ""
     }
   ],
   "teaching": [
     {
-      "course": "Teaching experience 1",
-      "institution": "University 1, Department",
-      "date": "2014-01-01",
-      "role": "Undergraduate course",
+      "course": "Undergraduate Project Supervision \u2014 Machine Learning for Maritime Object Classification",
+      "institution": "Dalian Maritime University, Navigation College",
+      "date": "2023-09-01",
+      "role": "Undergraduate supervision",
       "description": ""
     },
     {
-      "course": "Teaching experience 2",
-      "institution": "University 1, Department",
-      "date": "2015-01-01",
-      "role": "Workshop",
+      "course": "Instructor \u2014 Ensemble Kalman Filter Practicum, DARC Advanced Training Course",
+      "institution": "University of Reading (NERC / NCEO / DARC)",
+      "date": "2025-06-01",
+      "role": "Short course / training",
+      "description": ""
+    },
+    {
+      "course": "MSc Student Mentoring \u2014 Ocean Reanalysis Validation",
+      "institution": "National Centre for Earth Observation, University of Reading",
+      "date": "2025-09-01",
+      "role": "Postgraduate mentoring",
       "description": ""
     }
   ],
   "portfolio": [
     {
-      "name": "Portfolio item number 1",
+      "name": "Ensemble Data Assimilation for Arctic Sea Ice Forecasting (neXtSIM / DASIM II)",
       "category": "portfolio",
       "date": "",
       "url": "",
-      "description": "Short description of portfolio item number 1<br/><img src='/images/500x300.png'>"
+      "description": "Building the ensemble Kalman filter forecasting system for a next-generation Lagrangian sea ice model, now feeding operational Arctic forecasts.<br/>"
+    },
+    {
+      "name": "Viscoelastic Wave-in-Ice Modeling & WAVEWATCH III",
+      "category": "portfolio",
+      "date": "",
+      "url": "",
+      "description": "A universal wave-propagation model for the ice-covered ocean \u2014 from theory to operational spectral wave models.<br/>"
+    },
+    {
+      "name": "LS-WICE: Laboratory Wave\u2013Ice Interaction Experiments",
+      "category": "portfolio",
+      "date": "",
+      "url": "",
+      "description": "Large-scale tank experiments linking floe size to the effective elastic response of an ice cover.<br/>"
+    },
+    {
+      "name": "Probabilistic Sea Ice Forecasting (FOCUS)",
+      "category": "portfolio",
+      "date": "",
+      "url": "",
+      "description": "Quantifying and communicating forecast uncertainty for sea ice trajectories in the Arctic.<br/>"
+    },
+    {
+      "name": "Global Ocean Reanalysis Evaluation (GLOREN & ORACS)",
+      "category": "portfolio",
+      "date": "",
+      "url": "",
+      "description": "Cross-institutional evaluation of multi-terabyte ocean reanalyses, with AI-based methods to recover skill in data-sparse eras.<br/>"
+    },
+    {
+      "name": "Coupled Carbon\u2013Water Cycle Analysis (CPEO)",
+      "category": "portfolio",
+      "date": "",
+      "url": "",
+      "description": "Data-driven fusion of satellite and atmospheric datasets to reveal regional carbon\u2013water cycle anomalies.<br/>"
     }
   ]
 }

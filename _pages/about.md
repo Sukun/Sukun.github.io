@@ -12,11 +12,11 @@ I am a **polar ocean–ice scientist** with 10+ years of international research 
 
 ## Current Roles
 
-**Research Scientist (Data Assimilation & Reanalysis)**, National Centre for Earth Observation (NCEO), University of Reading, UK  
+**Strategic Research Scientist**, National Centre for Earth Observation (NCEO), University of Reading, UK  
 *August 2024 – Present*
 
 **Associate Professor**, Dalian Maritime University, China  
-*Concurrent appointment*
+*April 2023 - July 2024*
 
 ## Research Focus
 
@@ -29,7 +29,7 @@ My research explores three intersecting areas:
 ## Key Contributions
 
 - **Operational system**: neXtSIM ensemble data assimilation system for Arctic sea ice forecasting, deployed in the EU Copernicus Marine Service.
-- **Peer-reviewed research**: 17+ journal articles in *The Cryosphere*, *Journal of Geophysical Research: Oceans*, and related Q1 venues; 4 conference papers; 8+ invited presentations.
+- **Peer-reviewed research**: 17 journal articles in *The Cryosphere*, *Journal of Geophysical Research: Oceans*, and related Q1 venues; 4 conference papers; 8+ invited presentations.
 - **Technical leadership**: led cross-institutional evaluations across ECMWF, UK Met Office, Mercator Ocean, and other European centres; mentored postdocs and early-career researchers.
 - **Training & knowledge transfer**: developed open-source Jupyter notebooks on Ensemble Kalman Filtering for 30–40 researchers in the NERC/NCEO DARC Advanced Training Course (June 2025).
 

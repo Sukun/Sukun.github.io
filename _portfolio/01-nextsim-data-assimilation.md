@@ -4,7 +4,7 @@ excerpt: "Building the ensemble Kalman filter forecasting system for a next-gene
 collection: portfolio
 ---
 
-**Role:** Key contributor — ensemble forecast system development  
+**Role:** Primary developer — ensemble forecast system development  
 **Host:** Nansen Environmental and Remote Sensing Center (NERSC), Bergen, Norway  
 **Project:** DASIM II — *Data Assimilation in a new-generation sea ice model* (2019–2022)
 
