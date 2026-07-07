@@ -22,7 +22,7 @@ repository               : "Sukun/Sukun.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : # "profile.png"  # Placeholder for future headshot
+  avatar           : "profile.jpg"
   name             : "Dr. Sukun Cheng"
   pronouns         : "he/him"
   bio              : "Ocean & sea-ice scientist. Ocean reanalysis, numerical modeling, wave–ice interactions."
