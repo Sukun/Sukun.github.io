@@ -25,3 +25,6 @@ package-lock.json
 # Builder brief — not part of the published site
 prompt.md
 prompt.md.bak
+
+# Editor workspace files
+*.code-workspace

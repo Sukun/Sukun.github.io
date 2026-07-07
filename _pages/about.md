@@ -1,14 +1,14 @@
 ---
 permalink: /
 title: "About"
-excerpt: "Arctic Ocean-Ice Scientist | Data Assimilation & Reanalysis"
+excerpt: "Ocean & Sea-Ice Scientist | Reanalysis & Numerical Modeling"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-I am a **polar ocean–ice scientist** with 10+ years of international research experience building reproducible pipelines that connect satellite observations and in-situ data to numerical models. My work bridges ensemble data assimilation, ocean–wave–ice process understanding, and operational forecasting in the Arctic marginal ice zone.
+I am an **ocean and sea-ice scientist** working where satellite observations meet numerical models. Over 10+ years across the UK, Norway, the US, and China, my research has moved from wave–ice interaction in the Arctic marginal ice zone, through ensemble data assimilation for operational sea-ice forecasting, to my current focus: evaluating global ocean reanalyses and developing AI-enhanced methods to reconstruct the historical ocean state. At the National Centre for Earth Observation (NCEO), based at the University of Reading, I contribute to multi-product reanalysis benchmarking for a pan-European consortium including ECMWF, the UK Met Office, and Mercator Ocean.
 
 ## Current Roles
 
@@ -30,8 +30,20 @@ My research explores three intersecting areas:
 
 - **Operational system**: neXtSIM ensemble data assimilation system for Arctic sea ice forecasting, deployed in the EU Copernicus Marine Service.
 - **Peer-reviewed research**: 17 journal articles in *The Cryosphere*, *Journal of Geophysical Research: Oceans*, and related Q1 venues; 4 conference papers; 8+ invited presentations.
-- **Technical leadership**: led cross-institutional evaluations across ECMWF, UK Met Office, Mercator Ocean, and other European centres; mentored postdocs and early-career researchers.
+- **Cross-institutional collaboration**: contribute to reanalysis evaluations spanning ECMWF, the UK Met Office, Mercator Ocean, and other European centres.
 - **Training & knowledge transfer**: developed open-source Jupyter notebooks on Ensemble Kalman Filtering for 30–40 researchers in the NERC/NCEO DARC Advanced Training Course (June 2025).
+
+## Expertise
+
+**Research areas** — Ocean & sea-ice reanalysis · Ensemble data assimilation (EnKF) · Wave–ice interaction & the marginal ice zone · Coupled ocean–ice modeling · Uncertainty quantification
+
+**Numerical models** — neXtSIM (Lagrangian sea ice) · WAVEWATCH III (IC3 contributor) · NEMO (ocean GCM) · SWAN · OpenFOAM
+
+**Data science & ML** — Python (NumPy · Pandas · Xarray · Scikit-Learn · PyTorch) · CNNs · time-series & statistical modeling · MATLAB · Fortran · C/C++
+
+**Earth observation & geospatial** — CryoSat · Sentinel · GRACE · MODIS · NetCDF/HDF5/GRIB · Copernicus CMEMS · ECMWF · EDITO
+
+**Computing** — HPC/SLURM · Linux · Git · Docker
 
 ## Background
 

@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Dr. Sukun Cheng"
 title_separator          : "-"
 name                     : &name "Sukun Cheng"
-description              : &description "Arctic Ocean-Ice Scientist | Data Assimilation & Reanalysis"
+description              : &description "Ocean & Sea-Ice Scientist | Reanalysis & Numerical Modeling"
 url                      : https://Sukun.github.io # The base hostname & protocol for your site
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Sukun/Sukun.github.io"
@@ -25,7 +25,7 @@ author:
   avatar           : # "profile.png"  # Placeholder for future headshot
   name             : "Dr. Sukun Cheng"
   pronouns         : "he/him"
-  bio              : "Polar ocean–ice scientist. Data assimilation, ensemble forecasting, wave–ice interactions."
+  bio              : "Ocean & sea-ice scientist. Ocean reanalysis, numerical modeling, wave–ice interactions."
   location         : "Reading, UK"
   employer         : "National Centre for Earth Observation, University of Reading"
   uri              : # URL
