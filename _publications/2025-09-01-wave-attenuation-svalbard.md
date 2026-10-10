@@ -1,24 +1,28 @@
 ---
-title: "Wave attenuation by sea ice in the marginal ice zone: Insights from four campaigns near Svalbard"
+title: "Wave Attenuation by Sea Ice in the Marginal Ice Zone: Estimation and Rollover Behavior"
 collection: publications
 category: manuscripts
 permalink: /publication/2025-09-01-wave-attenuation-svalbard
-excerpt: 'Manuscript under review: Multi-campaign analysis of wave attenuation in the Svalbard marginal ice zone.'
-date: 2025-09-01
-venue: 'Journal of Physical Oceanography (under review)'
-status: 'under review'
-authors: "Zhaohui Cheng, Øyvind Breivik, Jean Rabault, Sukun Cheng, Joshua Kousal, Lichuan Wu"
-citation: 'Zhaohui Cheng, Øyvind Breivik, Jean Rabault, Sukun Cheng, Joshua Kousal, Lichuan Wu. Wave attenuation by sea ice in the marginal ice zone: Insights from four campaigns near Svalbard. <i>Journal of Physical Oceanography</i> (under review, submitted September 2025).'
+excerpt: 'Published analysis of wave attenuation, instrument noise, and wind-input effects using four Svalbard field datasets.'
+date: 2026-09-16
+venue: 'Journal of Physical Oceanography'
+status: 'published'
+volume: 56
+issue: 11
+pages: '2507–2521'
+doi: '10.1175/JPO-D-25-0172.1'
+paperurl: 'https://doi.org/10.1175/JPO-D-25-0172.1'
+authors: "Zhaohui Cheng, Øyvind Breivik, Jean Rabault, Sukun Cheng, Joshua Kousal, Takehiko Nose, Mario Hoppmann, Takuji Waseda, Tsubasa Kodaira, Lichuan Wu"
+citation: 'Cheng, Z., Breivik, Ø., Rabault, J., <b>Cheng, S.</b>, Kousal, J., Nose, T., Hoppmann, M., Waseda, T., Kodaira, T., & Wu, L. (2026). Wave Attenuation by Sea Ice in the Marginal Ice Zone: Estimation and Rollover Behavior. <i>Journal of Physical Oceanography</i>, 56(11), 2507–2521. doi:10.1175/JPO-D-25-0172.1'
 ---
 
-This manuscript synthesizes observations from four field campaigns in the Svalbard marginal ice zone to characterize wave attenuation across varying ice conditions. The work provides insights into the physical mechanisms driving wave energy dissipation and ice–ocean momentum transfer.
+This study analyzes four wave-buoy datasets collected around Svalbard between 2020 and 2023. It examines spectral wave attenuation and the effects of instrument noise and local wind energy input on high-frequency rollover in attenuation estimates.
 
-**Status:** Submitted September 2025 to the Journal of Physical Oceanography (Q1).
+**Status:** Published online on 16 September 2026; assigned to volume 56, issue 11 (November 2026), pages 2507–2521.
 
 **Key contributions:**
-- Multi-campaign synthesis of wave–ice observations near Svalbard
-- Systematic characterization of attenuation rates across ice regimes
-- Physical insights into wave energy dissipation mechanisms
-- Data-driven parametrization improvements for wave-ice models
+- Multi-campaign analysis of wave attenuation near Svalbard
+- Assessment of noise and wind-input effects on attenuation estimates
+- Improved interpretation of high-frequency rollover behavior
 
-**Note:** This paper is currently under peer review. Please check the target journal or the author's Google Scholar profile for the latest publication status.
+[Read the published paper](https://doi.org/10.1175/JPO-D-25-0172.1).

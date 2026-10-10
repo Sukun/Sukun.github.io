@@ -28,14 +28,17 @@ Professional Experience
   * Develop AI-enhanced smoothing methods (ORACS) to recover reanalysis skill in data-sparse eras
   * Data-driven analysis of coupled carbon–water cycle processes (CPEO), integrating GRACE and MODIS observations
 
-* **Associate Professor**, Navigation College, *2023 – 2024*
+* **Xinghai Associate Professor (talent recruitment appointment)**, Navigation College, *2023 – 2024*
   * Dalian Maritime University, Dalian, China
   * Designed the framework and experimental protocols for a coastal ocean dynamics monitoring platform; formulated national-level research funding proposals
   * Supervised undergraduate capstone projects applying CNNs to maritime object classification from radar and optical imagery
 
-* **Postdoctoral Researcher**, *2019 – 2022*
+* **Research completion and career transition**, *May 2022 – March 2023*
+  * Completed revisions of research manuscripts following the end of my NERSC contract in April 2022, while seeking my next position.
+
+* **Postdoctoral Researcher**, *January 2019 – April 2022*
   * Nansen Environmental and Remote Sensing Center (NERSC), Bergen, Norway
-  * Primary developer of the neXtSIM ensemble data assimilation system (DASIM II project); implemented the Ensemble Kalman Filter for a Lagrangian sea-ice model and integrated real-time satellite drift observations
+  * Primary developer of the neXtSIM ensemble data assimilation system (DASIM II project); implemented the Ensemble Kalman Filter for a Lagrangian sea-ice model and assimilated OSI-SAF sea ice concentration and CS2SMOS sea ice thickness; used unassimilated drift observations for independent validation
   * Flagship result published in *The Cryosphere* (2023)
 
 * **Postdoctoral Researcher**, *2018*
@@ -60,6 +63,7 @@ Technical Skills
 
 Publications
 ======
+18 peer-reviewed journal articles in total; selected publications are listed below.
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>

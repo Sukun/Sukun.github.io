@@ -4,7 +4,7 @@
     "email": "chengsukun@gmail.com",
     "phone": "",
     "website": "https://Sukun.github.io",
-    "summary": "Currently employed at National Centre for Earth Observation, University of Reading. Polar ocean\u2013ice scientist. Data assimilation, ensemble forecasting, wave\u2013ice interactions.",
+    "summary": "Currently employed at National Centre for Earth Observation, University of Reading. Ocean & sea-ice scientist. Ocean reanalysis, numerical modeling, wave\u2013ice interactions.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -22,6 +22,11 @@
         "network": "ORCID",
         "username": "",
         "url": "https://orcid.org/0000-0002-7304-2442"
+      },
+      {
+        "network": "ResearchGate",
+        "username": "",
+        "url": "https://www.researchgate.net/profile/Sukun-Cheng-2?ev=hdr_xprf"
       },
       {
         "network": "GitHub",
@@ -59,16 +64,16 @@
     {
       "name": "Arctic sea ice data assimilation combining an ensemble Kalman filter with a novel Lagrangian sea ice model for the winter 2019\u20132020",
       "publisher": "The Cryosphere",
-      "releaseDate": "2023-06-01",
+      "releaseDate": "2023-04-25",
       "website": "https://doi.org/10.5194/tc-17-1735-2023",
       "summary": "Ensemble Kalman Filter implementation for Arctic sea ice forecasting using satellite observations."
     },
     {
-      "name": "Wave attenuation by sea ice in the marginal ice zone: Insights from four campaigns near Svalbard",
-      "publisher": "Journal of Physical Oceanography (under review)",
-      "releaseDate": "2025-09-01",
-      "website": "",
-      "summary": "Manuscript under review: Multi-campaign analysis of wave attenuation in the Svalbard marginal ice zone."
+      "name": "Wave Attenuation by Sea Ice in the Marginal Ice Zone: Estimation and Rollover Behavior",
+      "publisher": "Journal of Physical Oceanography",
+      "releaseDate": "2026-09-16",
+      "website": "https://doi.org/10.1175/JPO-D-25-0172.1",
+      "summary": "Published analysis of wave attenuation, instrument noise, and wind-input effects using four Svalbard field datasets."
     }
   ],
   "presentations": [
@@ -158,7 +163,7 @@
       "category": "portfolio",
       "date": "",
       "url": "",
-      "description": "Building the ensemble Kalman filter forecasting system for a next-generation Lagrangian sea ice model, now feeding operational Arctic forecasts.<br/>"
+      "description": "Developing and evaluating ensemble data assimilation for a Lagrangian sea ice model on a moving adaptive mesh.<br/>"
     },
     {
       "name": "Viscoelastic Wave-in-Ice Modeling & WAVEWATCH III",

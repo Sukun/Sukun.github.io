@@ -4,7 +4,7 @@ collection: publications
 category: manuscripts
 permalink: /publication/2023-06-01-arctic-sea-ice-data-assimilation
 excerpt: 'Ensemble Kalman Filter implementation for Arctic sea ice forecasting using satellite observations.'
-date: 2023-06-01
+date: 2023-04-25
 venue: 'The Cryosphere'
 volume: 17
 pages: '1735–1754'
@@ -14,12 +14,14 @@ paperurl: 'https://doi.org/10.5194/tc-17-1735-2023'
 citation: 'Cheng, S., Chen, Y., Aydogdu, A., Bertino, L., Carrassi, A., Rampal, P., & Jones, C.K. (2023). Arctic sea ice data assimilation combining an ensemble Kalman filter with a novel Lagrangian sea ice model for the winter 2019–2020. <i>The Cryosphere</i>, 17, 1735–1754. doi:10.5194/tc-17-1735-2023'
 ---
 
-This paper describes the implementation of an ensemble Kalman Filter (EnKF) for Arctic sea ice forecasting, integrating real-time satellite observations (CryoSat, Sentinel, MODIS) with a novel Lagrangian sea ice model (neXtSIM). The system is operationally deployed in the EU Copernicus Marine Service for Arctic shipping safety forecasts.
+This paper implements a deterministic ensemble Kalman filter (DEnKF) for the Lagrangian sea ice model neXtSIM. It assimilates OSI-SAF sea ice concentration and CS2SMOS sea ice thickness, and uses unassimilated OSI-SAF sea ice drift for independent validation in winter 2019–2020.
 
 **Key contributions:**
 - Novel EnKF implementation for Lagrangian sea ice models
-- Integration of multi-source satellite data streams for real-time forecast updates
-- Demonstrated significant improvement in short-term (1–7 day) drift prediction skill
-- System architecture documentation for operational transition
+- Assimilation of satellite sea ice concentration and thickness products
+- Comparison of 40-member assimilation experiments against a free-run ensemble
+- Evaluation of sea ice thickness, concentration, extent, and drift
 
-**Impact:** Q1 journal (IF 5.8); cited for operational Arctic forecasting systems.
+**Scope:** The experiments use analyzed forcing fields and establish a research basis for future operational implementation. Concentration and thickness are evaluated against the assimilated products; drift provides independent validation.
+
+[Figure 5 corrigendum](https://doi.org/10.5194/tc-17-1735-2023-corrigendum).
