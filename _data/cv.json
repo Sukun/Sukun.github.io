@@ -213,6 +213,13 @@
       "date": "",
       "url": "",
       "description": "Hardware and firmware development on an open-source Arctic wave buoy, from prototype to planned field deployment.<br/>"
+    },
+    {
+      "name": "auto_research: A Personal AI Research Lab",
+      "category": "portfolio",
+      "date": "",
+      "url": "",
+      "description": "Orchestration system that turns a research idea into a researched, implemented and verified result by coordinating existing AI products as a virtual research team.<br/>"
     }
   ]
 }
