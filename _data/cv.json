@@ -74,6 +74,13 @@
       "releaseDate": "2026-09-16",
       "website": "https://doi.org/10.1175/JPO-D-25-0172.1",
       "summary": "Published analysis of wave attenuation, instrument noise, and wind-input effects using four Svalbard field datasets."
+    },
+    {
+      "name": "Reanalysis Evaluation of the Atlantic Meridional Overturning Circulation Variations",
+      "publisher": "Ocean Science (submitted)",
+      "releaseDate": "2026-10-01",
+      "website": "",
+      "summary": "Multi-product evaluation of AMOC variations in global ocean reanalyses (submitted to Ocean Science)."
     }
   ],
   "presentations": [
@@ -199,6 +206,13 @@
       "date": "",
       "url": "",
       "description": "Data-driven fusion of satellite and atmospheric datasets to reveal regional carbon\u2013water cycle anomalies.<br/>"
+    },
+    {
+      "name": "Open-Source Polar Wave Buoy (OpenMetBuoy)",
+      "category": "portfolio",
+      "date": "",
+      "url": "",
+      "description": "Hardware and firmware development on an open-source Arctic wave buoy, from prototype to planned field deployment.<br/>"
     }
   ]
 }

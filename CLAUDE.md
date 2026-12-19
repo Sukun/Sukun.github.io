@@ -41,7 +41,7 @@ English is the primary language. `_pages/zh/` holds Chinese placeholder pages (`
 
 ## Content rules (from prompt.md — mandatory)
 
-- **Canonical source of truth** is the user's local application materials in `../job application/` (notably `CV & publication/cv_academic_7.2026.md` for academic framing and `CV & publication/resume_industry_7.2026.md` for industry framing). Google Scholar / LinkedIn are best-effort supplements only — never block on them.
+- **Canonical source of truth** is the user's local application materials in `../job application/` (notably `CV & publication/source/cv_academic_en.md` for academic framing and `CV & publication/source/resume_industry_en.md` for industry framing; see `CV & publication/README.md`). Google Scholar / LinkedIn are best-effort supplements only — never block on them.
 - **Never invent** publications, roles, projects, grants, or dates. Every factual claim must trace to the CV or an explicitly listed source. Rephrasing is fine; fabricating is not.
 - **Never publish**: postal address, ID numbers, signature images, private contact details, or anything from the exclusion list in `prompt.md` (`documents/` identity files, `planning/`, `2023申请单位、项目/`, application zips).
 - Content changes go module-by-module with user review; treat the user as content owner and pause at the gates defined in `prompt.md`.

@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-A summary of my education, experience, and academic activity. My full publication list is available on [Google Scholar](https://scholar.google.com/citations?user=v0MCVPoAAAAJ&hl=zh-CN).
+A summary of my education, experience, and academic activity. [Download the CV as PDF](/files/SukunCheng_CV.pdf). My full publication list is available on [Google Scholar](https://scholar.google.com/citations?user=v0MCVPoAAAAJ&hl=zh-CN).
 
 Education
 ======
@@ -22,13 +22,13 @@ Education
 
 Professional Experience
 ======
-* **Strategic Research Scientist**, *2024 – Present*
+* **Strategic Research Scientist**, *August 2024 – Present*
   * National Centre for Earth Observation (NCEO), University of Reading, UK
-  * Lead evaluation of global ocean reanalysis products (GLOREN) with ECMWF, UK Met Office, Mercator Ocean, and CMCC, focusing on AMOC and subpolar ocean–ice interaction
+  * Lead evaluation of global ocean reanalysis products (GLOREN) with ECMWF, UK Met Office, Mercator Ocean, and CMCC, focusing on AMOC and subpolar ocean–ice interaction; first-author AMOC paper submitted to *Ocean Science*
   * Develop AI-enhanced smoothing methods (ORACS) to recover reanalysis skill in data-sparse eras
   * Data-driven analysis of coupled carbon–water cycle processes (CPEO), integrating GRACE and MODIS observations
 
-* **Xinghai Associate Professor (talent recruitment appointment)**, Navigation College, *2023 – 2024*
+* **Xinghai Associate Professor (talent recruitment appointment)**, Navigation College, *April 2023 – July 2024*
   * Dalian Maritime University, Dalian, China
   * Designed the framework and experimental protocols for a coastal ocean dynamics monitoring platform; formulated national-level research funding proposals
   * Supervised undergraduate capstone projects applying CNNs to maritime object classification from radar and optical imagery
@@ -41,9 +41,10 @@ Professional Experience
   * Primary developer of the neXtSIM ensemble data assimilation system (DASIM II project); implemented the Ensemble Kalman Filter for a Lagrangian sea-ice model and assimilated OSI-SAF sea ice concentration and CS2SMOS sea ice thickness; used unassimilated drift observations for independent validation
   * Flagship result published in *The Cryosphere* (2023)
 
-* **Postdoctoral Researcher**, *2018*
+* **Postdoctoral Researcher**, *May – November 2018*
   * Clarkson University, USA
-  * Wave–ice interaction research using field-campaign data and viscoelastic modeling
+  * Calibrated viscoelastic wave-in-ice models against three independent field-campaign and satellite datasets, informing the WAVEWATCH III IC3 sea-ice module
+  * Contributed to the EU Horizon 2020 LS-WICE laboratory experiments on wave propagation and wave loads on floating structures in ice
 
 Research Areas
 ======
@@ -63,7 +64,7 @@ Technical Skills
 
 Publications
 ======
-18 peer-reviewed journal articles in total; selected publications are listed below.
+18 peer-reviewed journal articles in total, plus one first-author manuscript under review; selected publications are listed below.
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>

@@ -31,9 +31,11 @@ My research explores three intersecting areas:
 ## Key Contributions
 
 - **Assimilation system development**: developed and evaluated a DEnKF system for neXtSIM on a moving adaptive mesh, providing a research basis for improved Arctic sea ice prediction.
-- **Peer-reviewed research**: 18 journal articles in *The Cryosphere*, *Journal of Geophysical Research: Oceans*, and related Q1 venues; 4 conference papers; 8+ invited presentations.
+- **Peer-reviewed research**: 18 journal articles in *The Cryosphere*, *Journal of Geophysical Research: Oceans*, and related Q1 venues; 4 conference papers; 8+ invited presentations. A first-author reanalysis evaluation of AMOC variations is submitted to *Ocean Science*.
 - **Cross-institutional collaboration**: contribute to reanalysis evaluations spanning ECMWF, the UK Met Office, Mercator Ocean, and other European centres.
 - **Training & knowledge transfer**: developed open-source Jupyter notebooks on Ensemble Kalman Filtering for 30–40 researchers in the NERC/NCEO DARC Advanced Training Course (June 2025).
+
+- **Open-source instrumentation**: since 2025, hardware and firmware work on the open-source OpenMetBuoy polar wave buoy, in collaboration with Uppsala University ([project](/portfolio/07-openmetbuoy/)).
 
 ## Expertise
 

@@ -14,7 +14,7 @@ At NCEO I lead evaluation of **global ocean reanalysis products** in collaborati
 
 ## Contributions
 
-- **GLOREN:** Built a cross-platform evaluation framework validating high-resolution reanalyses against independent observations across multi-terabyte datasets, assessing performance across the North Atlantic and subpolar regions.
+- **GLOREN:** Built a cross-platform evaluation framework validating high-resolution reanalyses against independent observations across multi-terabyte datasets, assessing performance across the North Atlantic and subpolar regions. The AMOC results are submitted to *Ocean Science* (first author).
 - **ORACS:** Developing **AI-enhanced smoothing algorithms** to improve reanalysis skill during observing-network transitions — recovering quality in the pre-Argo and pre-altimetry eras when observations were sparse.
 
 This work extends my forecasting background toward long-term ocean state estimation and climate-scale evaluation.
