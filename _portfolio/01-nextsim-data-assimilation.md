@@ -10,7 +10,7 @@ collection: portfolio
 
 ## Overview
 
-I led the development of the ensemble forecasting system for **neXtSIM**, a novel Lagrangian sea ice model. The goal was to bring rigorous ensemble data assimilation to a model whose moving, deforming mesh makes conventional assimilation methods difficult to apply.
+I was the primary developer of the ensemble forecasting system for **neXtSIM**, a novel Lagrangian sea ice model. The goal was to bring rigorous ensemble data assimilation to a model whose moving, deforming mesh makes conventional assimilation methods difficult to apply.
 
 ## Contributions
 

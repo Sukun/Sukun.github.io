@@ -29,8 +29,8 @@ lang: zh
 ## 主要贡献
 
 - **同化系统开发**：为拉格朗日海冰模型neXtSIM实现DEnKF，连接自适应移动网格与固定参考网格，开展集合试验及观测验证，为后续业务化研究提供基础。
-- **同行评审研究成果**：已发表18篇期刊论文，主要发表于*The Cryosphere*、*Journal of Geophysical Research: Oceans*等Q1期刊；另有4篇会议论文、8+次学术报告。
-- **技术领导力**：主导跨机构评估工作，合作方包括ECMWF、英国气象局、Mercator Ocean等欧洲机构；指导博士后及青年科研人员。
+- **同行评审研究成果**：已发表18篇期刊论文，主要发表于*The Cryosphere*、*Journal of Geophysical Research: Oceans*等Q1期刊；另有4篇会议论文、8+次学术报告；1篇第一作者论文（AMOC再分析评估）在投*Ocean Science*。
+- **跨机构合作**：作为主要研究人员参与全球海洋再分析产品评估，合作方包括ECMWF、英国气象局、Mercator Ocean等欧洲机构；指导一名硕士研究生开展再分析验证研究。
 - **培训与知识传播**：为NERC/NCEO DARC数据同化高级培训课程（2025年6月）的30–40名学员开发开源Jupyter Notebook教程，讲授集合卡尔曼滤波实践。
 
 ## 教育背景

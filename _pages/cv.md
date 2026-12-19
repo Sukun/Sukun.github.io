@@ -24,7 +24,7 @@ Professional Experience
 ======
 * **Strategic Research Scientist**, *August 2024 – Present*
   * National Centre for Earth Observation (NCEO), University of Reading, UK
-  * Lead evaluation of global ocean reanalysis products (GLOREN) with ECMWF, UK Met Office, Mercator Ocean, and CMCC, focusing on AMOC and subpolar ocean–ice interaction; first-author AMOC paper submitted to *Ocean Science*
+  * Main researcher in the evaluation of global ocean reanalysis products (GLOREN) with ECMWF, UK Met Office, Mercator Ocean, and CMCC, focusing on AMOC and subpolar ocean–ice interaction; first-author AMOC paper submitted to *Ocean Science*
   * Develop AI-enhanced smoothing methods (ORACS) to recover reanalysis skill in data-sparse eras
   * Data-driven analysis of coupled carbon–water cycle processes (CPEO), integrating GRACE and MODIS observations
 

@@ -4,7 +4,7 @@ excerpt: "A universal wave-propagation model for the ice-covered ocean — from 
 collection: portfolio
 ---
 
-**Role:** Lead researcher (PhD & postdoctoral)  
+**Role:** Primary researcher (PhD & postdoctoral)  
 **Advisor:** Prof. Hayley H. Shen, Clarkson University, USA  
 **Period:** 2013–2020
 

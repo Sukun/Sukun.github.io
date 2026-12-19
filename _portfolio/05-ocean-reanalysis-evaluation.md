@@ -4,13 +4,13 @@ excerpt: "Cross-institutional evaluation of multi-terabyte ocean reanalyses, wit
 collection: portfolio
 ---
 
-**Role:** Core developer / research scientist  
+**Role:** Main researcher  
 **Host:** National Centre for Earth Observation (NCEO), University of Reading, UK  
 **Period:** 2024–present
 
 ## Overview
 
-At NCEO I lead evaluation of **global ocean reanalysis products** in collaboration with **ECMWF, the UK Met Office, Mercator Ocean, CMCC**, and other European centres, with emphasis on the **Atlantic Meridional Overturning Circulation (AMOC)** and subpolar ocean–ice interaction.
+At NCEO I am a main researcher in the evaluation of **global ocean reanalysis products** in collaboration with **ECMWF, the UK Met Office, Mercator Ocean, CMCC**, and other European centres, with emphasis on the **Atlantic Meridional Overturning Circulation (AMOC)** and subpolar ocean–ice interaction.
 
 ## Contributions
 
